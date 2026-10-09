@@ -1,0 +1,9 @@
+beautifulsoup4>=4.12
+langchain-text-splitters>=0.3
+numpy>=1.26
+pandas>=2.2
+sentence-transformers>=3.0
+torch>=2.2
+# Development
+notebook
+pytest>=8.0

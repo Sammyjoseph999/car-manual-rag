@@ -1,0 +1,6 @@
+# What the test suite needs. The tests use a stand-in embedder,
+# so the embedding libraries are not required.
+beautifulsoup4>=4.12
+langchain-text-splitters>=0.3
+numpy>=1.26
+pytest>=8.0
