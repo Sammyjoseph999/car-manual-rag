@@ -84,3 +84,7 @@ The 14 tests run on a small made-up manual with a stand-in embedder, so they nee
 | `carmanual/assistant.py` | Lookup, quoting, "not found" and close-call handling |
 | `carmanual/evaluate.py` | The two question sets and the comparison |
 | `notebook.ipynb` | Walk-through with results |
+
+## License
+
+The code is released under the [MIT License](LICENSE). Datasets keep the terms of their original sources, described above.
