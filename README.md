@@ -34,7 +34,7 @@ Share of questions where the right entry is ranked first (hit@1) or in the top t
 - Across all 44 questions the assistant's top answer was wrong twice, and the close-call flag caught both. It also flagged two correct answers.
 - 15 of the 32 warnings tell the driver to stop or act immediately.
 
-The test is small, the driver questions were written by hand, and the two thresholds were chosen by looking at these results. The notebook discusses these limits.
+The test is small, the driver questions were written with a language model's help, and the two thresholds were chosen by looking at these results. The notebook discusses these limits.
 
 ## Running it
 
